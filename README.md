@@ -27,6 +27,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Logistic Regression Training Loop](https://www.tensortonic.com/problems/logistic-regression-training?utm_source=github&utm_medium=community&utm_campaign=solutions) | Train binary logistic regression in NumPy using sigmoid probabilities, gradient descent, and learned weight and bias parameters. |
 | [Implement Majority Class Classifier](https://www.tensortonic.com/problems/majority-classifier?utm_source=github&utm_medium=community&utm_campaign=solutions) | Fit a majority-class baseline and predict the most frequent training label for every requested sample. |
 | [Compute 3D Vector Norm](https://www.tensortonic.com/problems/vector-norm-3d?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute the Euclidean norm of a 3D vector from the square root of summed squared coordinates. |
+| [Create Searchable Chunk Embeddings](https://www.tensortonic.com/projects/rag-agent/rag-create-text-embedding?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Split Documents into Retrieval Chunks](https://www.tensortonic.com/projects/rag-agent/rag-load-documents?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/lester_leong89?utm_source=github&utm_medium=community&utm_campaign=solutions)
